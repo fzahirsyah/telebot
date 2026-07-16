@@ -1,0 +1,21 @@
+# ---- Virtual Environment ----
+venv/
+env/
+ENV/
+.venv/
+data/
+
+# ---- Environment & Config ----
+.env
+*.env
+config.json
+secrets.json
+
+# python caches
+*.pyc
+__pycache__/
+
+__pycache__/
+*.pyc__pycache__/
+*.pyc
+.DS_Store
